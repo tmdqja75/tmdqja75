@@ -1,0 +1,58 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 17810489,
+      "cache_write_tokens": 328537,
+      "headline_total": 118082,
+      "input_tokens": 356,
+      "output_tokens": 117726,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 8221312,
+      "cache_write_tokens": 0,
+      "headline_total": 556934,
+      "input_tokens": 526646,
+      "output_tokens": 26435,
+      "reasoning_tokens": 3853,
+      "session_count": 11,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "e10c83dba3303484e7d5bc4c5e7fa3e7be6876e54e5f6df98261f227aa1b13d1",
+  "date": "2026-11-29",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-opus-5-5": 17872562,
+    "claude-sonnet-5-5": 384546,
+    "gpt-6.1-terra": 8778246
+  },
+  "schema_version": 2,
+  "skills": {
+    "docker-compose-service-maintenance": 5,
+    "github-workflows": 1,
+    "hermes-agent": 3,
+    "hwp": 4,
+    "k-skill:hwp": 1,
+    "k-skill:rhwp-edit": 1,
+    "macos-computer-use": 4,
+    "rhwp-advanced": 2,
+    "rhwp-edit": 4,
+    "software-development-lifecycle": 1,
+    "writing-and-voice-editing": 2
+  }
+}
