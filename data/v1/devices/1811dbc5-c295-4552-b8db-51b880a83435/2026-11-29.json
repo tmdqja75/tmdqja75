@@ -1,14 +1,14 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 0,
-      "headline_total": 0,
-      "input_tokens": 0,
-      "output_tokens": 0,
+      "cache_read_tokens": 4605434,
+      "cache_write_tokens": 151077,
+      "headline_total": 23714,
+      "input_tokens": 128,
+      "output_tokens": 23586,
       "reasoning_tokens": 0,
-      "session_count": 0,
-      "source_status": "available_with_zero_activity"
+      "session_count": 1,
+      "source_status": "available_with_activity"
     },
     "codex": {
       "cache_read_tokens": 0,
@@ -21,22 +21,29 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 0,
+      "cache_read_tokens": 584960,
       "cache_write_tokens": 0,
-      "headline_total": 0,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "session_count": 0,
-      "source_status": "available_with_zero_activity"
+      "headline_total": 64028,
+      "input_tokens": 62385,
+      "output_tokens": 1551,
+      "reasoning_tokens": 92,
+      "session_count": 1,
+      "source_status": "available_with_activity"
     }
   },
-  "checksum": "bfda73eae91c74323260aad86c96a773b7d9b2cd738e20fd4c0b282404d887a3",
+  "checksum": "4417328f436ca966023fc74245b0047b09a0bb2c1de7af36255d9486b9bd19bd",
   "date": "2026-11-29",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {},
   "mcp_tools": {},
-  "models": {},
+  "models": {
+    "claude-opus-5-5": 4780225,
+    "gpt-6.1-terra": 648988
+  },
   "schema_version": 2,
-  "skills": {}
+  "skills": {
+    "apple-macos-automation": 1,
+    "productivity:microsoft-office": 2,
+    "using-superpowers": 1
+  }
 }

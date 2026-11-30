@@ -1,0 +1,46 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 59227717,
+      "cache_write_tokens": 2235837,
+      "headline_total": 345150,
+      "input_tokens": 692,
+      "output_tokens": 344458,
+      "reasoning_tokens": 0,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "source_unavailable"
+    }
+  },
+  "checksum": "f9ecbcd385312fbfb8eb3972d8a1f7503328e1052f7b4fac5b3346dcf094a367",
+  "date": "2026-11-30",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-opus-5-5": 61808704
+  },
+  "schema_version": 2,
+  "skills": {
+    "superpowers:brainstorming": 1
+  }
+}
