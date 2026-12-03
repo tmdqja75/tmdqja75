@@ -1,0 +1,49 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 6708022,
+      "cache_write_tokens": 388001,
+      "headline_total": 47900,
+      "input_tokens": 184,
+      "output_tokens": 47716,
+      "reasoning_tokens": 0,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 1784832,
+      "cache_write_tokens": 0,
+      "headline_total": 2031442,
+      "input_tokens": 2021360,
+      "output_tokens": 9508,
+      "reasoning_tokens": 574,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    }
+  },
+  "checksum": "64f8415b644fbc9fb3ae881c987f5ce86ba5800036c5305c9ed986d67d180c53",
+  "date": "2026-12-03",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-opus-5-5": 6682953,
+    "claude-sonnet-5-5": 460970,
+    "codex-auto-review": 36650,
+    "gpt-6.1-terra": 1994792
+  },
+  "schema_version": 2,
+  "skills": {
+    "code-review": 1
+  }
+}
