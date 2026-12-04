@@ -1,0 +1,88 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 52752570,
+      "cache_write_tokens": 1783207,
+      "headline_total": 445958,
+      "input_tokens": 1242,
+      "output_tokens": 444716,
+      "reasoning_tokens": 0,
+      "session_count": 9,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 596736,
+      "cache_write_tokens": 0,
+      "headline_total": 882041,
+      "input_tokens": 878954,
+      "output_tokens": 3063,
+      "reasoning_tokens": 24,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 44551179,
+      "cache_write_tokens": 575728,
+      "headline_total": 2248166,
+      "input_tokens": 2081620,
+      "output_tokens": 144798,
+      "reasoning_tokens": 21748,
+      "session_count": 32,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "4835c0e246317625f8473fdb1417858addfcdc89a7132dded05cba357461736a",
+  "date": "2026-12-04",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_dda730c0": 1,
+    "paseo": 29
+  },
+  "mcp_tools": {
+    "editor_paseo_dda730c0/list_schedules": 1,
+    "paseo/browser_click": 4,
+    "paseo/browser_close_tab": 2,
+    "paseo/browser_evaluate": 6,
+    "paseo/browser_list_hosts": 1,
+    "paseo/browser_list_tabs": 1,
+    "paseo/browser_logs": 1,
+    "paseo/browser_new_tab": 3,
+    "paseo/browser_resize": 2,
+    "paseo/browser_screenshot": 4,
+    "paseo/browser_snapshot": 4,
+    "paseo/browser_wait": 1
+  },
+  "models": {
+    "claude-haiku-4-5-20251001": 103458,
+    "claude-opus-5-5": 58747385,
+    "claude-sonnet-5-5": 309890,
+    "gpt-6.1-terra": 44078116
+  },
+  "schema_version": 2,
+  "skills": {
+    "apple-app-automation": 6,
+    "apple:apple-app-automation": 1,
+    "apple:macos-computer-use": 2,
+    "autonomous-ai-agents:autonomous-coding-agents": 1,
+    "brainstorming": 2,
+    "external-platform-automation": 2,
+    "graphify": 1,
+    "hermes-agent": 15,
+    "hwp": 1,
+    "k-skill:hwp": 6,
+    "k-skill:rhwp-advanced": 4,
+    "k-skill:rhwp-edit": 5,
+    "kcl-hangul-writing": 4,
+    "macos-computer-use": 1,
+    "paseo-plugin": 1,
+    "productivity-workspace-automation": 1,
+    "productivity:microsoft-office": 1,
+    "research:research-workflows": 1,
+    "rhwp-advanced": 1,
+    "rhwp-edit": 2,
+    "session-librarian": 2,
+    "software-development-lifecycle": 7,
+    "webhook-subscriptions": 1,
+    "writing-plans": 2
+  }
+}
