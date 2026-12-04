@@ -1,0 +1,61 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 254961,
+      "cache_write_tokens": 64810,
+      "headline_total": 1732,
+      "input_tokens": 12,
+      "output_tokens": 1720,
+      "reasoning_tokens": 0,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 41612145,
+      "cache_write_tokens": 293232,
+      "headline_total": 1204668,
+      "input_tokens": 962044,
+      "output_tokens": 165747,
+      "reasoning_tokens": 76877,
+      "session_count": 12,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "8cca7f98dab8e16251348c97da967f5f20a15a272ff8940488dec3e1e282063c",
+  "date": "2026-12-04",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-opus-5-5": 5863933,
+    "gpt-5.6-sol": 2722376,
+    "gpt-6.1-terra": 34845239
+  },
+  "schema_version": 2,
+  "skills": {
+    "(hidden)": 2,
+    "agent-browser": 1,
+    "apple-macos-automation": 5,
+    "brainstorming": 2,
+    "devops:webhook-subscriptions": 1,
+    "playwriter": 1,
+    "plugin:ponytail:ponytail": 10,
+    "productivity:productivity-app-integrations": 1,
+    "productivity:session-librarian": 1,
+    "software-development:software-development-lifecycle": 7,
+    "systematic-debugging": 6,
+    "test-driven-development": 2,
+    "using-superpowers": 6,
+    "verification-before-completion": 5
+  }
+}
