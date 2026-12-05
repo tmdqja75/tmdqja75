@@ -21,17 +21,17 @@
       "source_status": "available_with_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 44551179,
+      "cache_read_tokens": 44651531,
       "cache_write_tokens": 575728,
-      "headline_total": 2248166,
-      "input_tokens": 2081620,
-      "output_tokens": 144798,
-      "reasoning_tokens": 21748,
-      "session_count": 32,
+      "headline_total": 2295030,
+      "input_tokens": 2127108,
+      "output_tokens": 145788,
+      "reasoning_tokens": 22134,
+      "session_count": 33,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "4835c0e246317625f8473fdb1417858addfcdc89a7132dded05cba357461736a",
+  "checksum": "b03b4c6eaaf4f15c1f3b8c9b3a9b29dac2b3151b73acb0d7516ef04a488dac3c",
   "date": "2026-12-04",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {
@@ -56,7 +56,7 @@
     "claude-haiku-4-5-20251001": 103458,
     "claude-opus-5-5": 58747385,
     "claude-sonnet-5-5": 309890,
-    "gpt-6.1-terra": 44078116
+    "gpt-6.1-terra": 44225332
   },
   "schema_version": 2,
   "skills": {
@@ -65,6 +65,7 @@
     "apple:macos-computer-use": 2,
     "autonomous-ai-agents:autonomous-coding-agents": 1,
     "brainstorming": 2,
+    "daily-ai-agent-job-search": 1,
     "external-platform-automation": 2,
     "graphify": 1,
     "hermes-agent": 15,
