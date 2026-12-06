@@ -21,27 +21,28 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 867480,
+      "cache_read_tokens": 1525784,
       "cache_write_tokens": 38599,
-      "headline_total": 145536,
-      "input_tokens": 141204,
-      "output_tokens": 4201,
-      "reasoning_tokens": 131,
-      "session_count": 2,
+      "headline_total": 288644,
+      "input_tokens": 277638,
+      "output_tokens": 9639,
+      "reasoning_tokens": 1367,
+      "session_count": 3,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "01401c26834421f245780ecc6a2bb8cf505232f94b9fc67aeaaab7774ca69203",
+  "checksum": "b899507576d46240dfe004dfe313f4784954aed16e0d51771224d57222578017",
   "date": "2026-12-05",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {},
   "mcp_tools": {},
   "models": {
     "claude-opus-5-5": 296655,
-    "gpt-6.1-terra": 754960
+    "gpt-6.1-terra": 1556372
   },
   "schema_version": 2,
   "skills": {
+    "daily-ai-agent-job-search": 1,
     "docker-compose-service-maintenance": 2,
     "software-development-lifecycle": 2
   }
