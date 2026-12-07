@@ -1,0 +1,56 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 7615415,
+      "cache_write_tokens": 744324,
+      "headline_total": 64661,
+      "input_tokens": 286,
+      "output_tokens": 64375,
+      "reasoning_tokens": 0,
+      "session_count": 7,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 51844864,
+      "cache_write_tokens": 0,
+      "headline_total": 52591701,
+      "input_tokens": 52482868,
+      "output_tokens": 99728,
+      "reasoning_tokens": 9105,
+      "session_count": 7,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 3675865,
+      "cache_write_tokens": 53258,
+      "headline_total": 299518,
+      "input_tokens": 284137,
+      "output_tokens": 12510,
+      "reasoning_tokens": 2871,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "8bb68767286457836c488bfd99b12395bea1f09d504a60db85deb32d419cdf47",
+  "date": "2026-12-07",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "bems-db": 1
+  },
+  "mcp_tools": {
+    "bems-db/query": 1
+  },
+  "models": {
+    "claude-haiku-5-5": 105722,
+    "claude-opus-5-5": 7752856,
+    "claude-sonnet-5-5": 838729,
+    "codex-auto-review": 2250382,
+    "gpt-6.1-terra": 54097053
+  },
+  "schema_version": 2,
+  "skills": {
+    "mnemosyne-memory-override": 1,
+    "native-mcp": 1,
+    "paseo-plugin": 1
+  }
+}
