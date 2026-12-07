@@ -21,31 +21,32 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 2410947,
+      "cache_read_tokens": 5062083,
       "cache_write_tokens": 94191,
-      "headline_total": 270323,
-      "input_tokens": 252877,
-      "output_tokens": 16376,
-      "reasoning_tokens": 1070,
-      "session_count": 5,
+      "headline_total": 707956,
+      "input_tokens": 674334,
+      "output_tokens": 30156,
+      "reasoning_tokens": 3466,
+      "session_count": 12,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "a583e3663d34a5c44a3d6445eab28b0f59fc931096c01211d109d36445ac449a",
+  "checksum": "b0af67294d175a9e99e5d50c96f3b56c1bebb9428357eb35644e51903c8e6085",
   "date": "2026-12-06",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {},
   "mcp_tools": {},
   "models": {
     "claude-opus-5-5": 28055411,
-    "gpt-6.1-terra": 1005916,
-    "gpt-6.1-terra-900k": 1154864
+    "gpt-6.1-terra": 3839034,
+    "gpt-6.1-terra-900k": 1410515
   },
   "schema_version": 2,
   "skills": {
     "apple-app-automation": 1,
-    "docker-compose-service-maintenance": 4,
-    "hermes-agent": 1,
+    "daily-ai-agent-job-search": 1,
+    "docker-compose-service-maintenance": 5,
+    "hermes-agent": 5,
     "playwriter": 2
   }
 }

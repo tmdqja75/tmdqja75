@@ -1,0 +1,52 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 26768,
+      "cache_write_tokens": 68496,
+      "headline_total": 2108,
+      "input_tokens": 4,
+      "output_tokens": 2104,
+      "reasoning_tokens": 0,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 328832,
+      "cache_write_tokens": 0,
+      "headline_total": 417838,
+      "input_tokens": 413438,
+      "output_tokens": 4400,
+      "reasoning_tokens": 0,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 7242307,
+      "cache_write_tokens": 74096,
+      "headline_total": 602487,
+      "input_tokens": 577751,
+      "output_tokens": 21317,
+      "reasoning_tokens": 3419,
+      "session_count": 10,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "addf402a85796b05b9f35e24691c97b1d2ab4d43f0ce2f5342245262ce9f8723",
+  "date": "2026-12-07",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-opus-5-5": 387591,
+    "gpt-6.1-terra": 7128093,
+    "gpt-6.1-terra-900k": 918416
+  },
+  "schema_version": 2,
+  "skills": {
+    "danawa-price-search": 1,
+    "external-platform-automation": 2,
+    "hermes-agent": 6,
+    "naver-shopping-search": 1,
+    "playwriter": 4
+  }
+}
