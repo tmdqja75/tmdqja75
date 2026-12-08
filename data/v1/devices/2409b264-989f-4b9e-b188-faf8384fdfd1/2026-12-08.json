@@ -1,0 +1,67 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 2887168,
+      "cache_write_tokens": 0,
+      "headline_total": 3118113,
+      "input_tokens": 3102716,
+      "output_tokens": 15268,
+      "reasoning_tokens": 129,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 4343936,
+      "cache_write_tokens": 28466,
+      "headline_total": 448071,
+      "input_tokens": 424226,
+      "output_tokens": 22267,
+      "reasoning_tokens": 1578,
+      "session_count": 5,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "5577ac78ffd2d53d036666eea5c02997d4cd171d39d3c36ff34926c735c5197c",
+  "date": "2026-12-08",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_77ee4cc7": 15
+  },
+  "mcp_tools": {
+    "editor_paseo_77ee4cc7/create_agent": 2,
+    "editor_paseo_77ee4cc7/get_agent_activity": 3,
+    "editor_paseo_77ee4cc7/list_agents": 2,
+    "editor_paseo_77ee4cc7/list_models": 2,
+    "editor_paseo_77ee4cc7/list_providers": 2,
+    "editor_paseo_77ee4cc7/list_workspaces": 2,
+    "editor_paseo_77ee4cc7/respond_to_permission": 1,
+    "editor_paseo_77ee4cc7/send_agent_prompt": 1
+  },
+  "models": {
+    "claude-opus-5-5": 29124,
+    "gpt-6.1-terra": 1263380,
+    "gpt-6.1-terra-900k": 3527969,
+    "gpt-6.2-astra": 3118113
+  },
+  "schema_version": 2,
+  "skills": {
+    "(hidden)": 1,
+    "autonomous-coding-agents": 1,
+    "brainstorming": 2,
+    "docker-compose-service-maintenance": 1,
+    "graphify": 2,
+    "realtime-transit-integration": 2,
+    "research-workflows": 1,
+    "software-development-lifecycle": 2
+  }
+}

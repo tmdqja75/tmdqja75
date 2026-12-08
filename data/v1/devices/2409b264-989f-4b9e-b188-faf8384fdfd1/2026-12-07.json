@@ -21,32 +21,44 @@
       "source_status": "available_with_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 7242307,
+      "cache_read_tokens": 9878979,
       "cache_write_tokens": 74096,
-      "headline_total": 602487,
-      "input_tokens": 577751,
-      "output_tokens": 21317,
-      "reasoning_tokens": 3419,
-      "session_count": 10,
+      "headline_total": 1124216,
+      "input_tokens": 1082170,
+      "output_tokens": 36749,
+      "reasoning_tokens": 5297,
+      "session_count": 18,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "addf402a85796b05b9f35e24691c97b1d2ab4d43f0ce2f5342245262ce9f8723",
+  "checksum": "27137a9980e0129a7f2321c728e009e82162cf22b545bf34736e9eaf5784ac9d",
   "date": "2026-12-07",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
-  "mcp_servers": {},
-  "mcp_tools": {},
+  "mcp_servers": {
+    "editor_paseo_a91b6512": 6
+  },
+  "mcp_tools": {
+    "editor_paseo_a91b6512/list_agents": 2,
+    "editor_paseo_a91b6512/list_providers": 2,
+    "editor_paseo_a91b6512/list_workspaces": 2
+  },
   "models": {
     "claude-opus-5-5": 387591,
-    "gpt-6.1-terra": 7128093,
-    "gpt-6.1-terra-900k": 918416
+    "gpt-6.1-terra": 8810299,
+    "gpt-6.1-terra-900k": 2394611
   },
   "schema_version": 2,
   "skills": {
+    "autonomous-coding-agents": 1,
+    "brainstorming": 1,
+    "daily-ai-agent-job-search": 1,
     "danawa-price-search": 1,
     "external-platform-automation": 2,
     "hermes-agent": 6,
     "naver-shopping-search": 1,
-    "playwriter": 4
+    "playwriter": 4,
+    "productivity-workspace-automation": 1,
+    "research-workflows": 5,
+    "software-development-lifecycle": 2
   }
 }
