@@ -1,0 +1,56 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 45425140,
+      "cache_write_tokens": 2472883,
+      "headline_total": 522544,
+      "input_tokens": 822,
+      "output_tokens": 521722,
+      "reasoning_tokens": 0,
+      "session_count": 10,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "source_unavailable"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 3900265,
+      "cache_write_tokens": 75576,
+      "headline_total": 188469,
+      "input_tokens": 168137,
+      "output_tokens": 16598,
+      "reasoning_tokens": 3734,
+      "session_count": 5,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "9fa056747441abb0ae5aca0f63c53934d99302192694d4548a3b51dc1d8d1763",
+  "date": "2026-12-08",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-haiku-5-5": 55199,
+    "claude-opus-5-5": 48812099,
+    "gemini-4-neon-high": 2852,
+    "gpt-6.1-terra": 3714727
+  },
+  "schema_version": 2,
+  "skills": {
+    "apple-macos-automation": 1,
+    "brainstorming": 1,
+    "dataviz": 1,
+    "hwp": 2,
+    "playwriter": 2,
+    "session-librarian": 1,
+    "superpowers:brainstorming": 3,
+    "visual-artifact-design": 2
+  }
+}

@@ -1,22 +1,22 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 7615415,
-      "cache_write_tokens": 744324,
-      "headline_total": 64661,
-      "input_tokens": 286,
-      "output_tokens": 64375,
+      "cache_read_tokens": 7952898,
+      "cache_write_tokens": 1005949,
+      "headline_total": 72021,
+      "input_tokens": 314,
+      "output_tokens": 71707,
       "reasoning_tokens": 0,
-      "session_count": 7,
+      "session_count": 9,
       "source_status": "available_with_activity"
     },
     "codex": {
-      "cache_read_tokens": 51844864,
+      "cache_read_tokens": 52106112,
       "cache_write_tokens": 0,
-      "headline_total": 52591701,
-      "input_tokens": 52482868,
-      "output_tokens": 99728,
-      "reasoning_tokens": 9105,
+      "headline_total": 53102032,
+      "input_tokens": 52990648,
+      "output_tokens": 102130,
+      "reasoning_tokens": 9254,
       "session_count": 7,
       "source_status": "available_with_activity"
     },
@@ -31,7 +31,7 @@
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "8bb68767286457836c488bfd99b12395bea1f09d504a60db85deb32d419cdf47",
+  "checksum": "1fa9f20a9b7a7fcfd15123d95af79c578f9cf7df360864b69b43bdcd1a6d6571",
   "date": "2026-12-07",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
@@ -41,16 +41,17 @@
     "bems-db/query": 1
   },
   "models": {
-    "claude-haiku-5-5": 105722,
-    "claude-opus-5-5": 7752856,
+    "claude-haiku-5-5": 159314,
+    "claude-opus-5-5": 8305732,
     "claude-sonnet-5-5": 838729,
     "codex-auto-review": 2250382,
-    "gpt-6.1-terra": 54097053
+    "gpt-6.1-terra": 54607384
   },
   "schema_version": 2,
   "skills": {
     "mnemosyne-memory-override": 1,
     "native-mcp": 1,
-    "paseo-plugin": 1
+    "paseo-plugin": 2,
+    "superpowers:brainstorming": 1
   }
 }
