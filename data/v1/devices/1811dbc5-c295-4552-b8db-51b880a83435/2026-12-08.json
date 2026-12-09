@@ -1,13 +1,13 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 45425140,
-      "cache_write_tokens": 2472883,
-      "headline_total": 522544,
-      "input_tokens": 822,
-      "output_tokens": 521722,
+      "cache_read_tokens": 49484792,
+      "cache_write_tokens": 4302306,
+      "headline_total": 619030,
+      "input_tokens": 916,
+      "output_tokens": 618114,
       "reasoning_tokens": 0,
-      "session_count": 10,
+      "session_count": 12,
       "source_status": "available_with_activity"
     },
     "codex": {
@@ -21,26 +21,26 @@
       "source_status": "source_unavailable"
     },
     "hermes_agent": {
-      "cache_read_tokens": 3900265,
+      "cache_read_tokens": 4234729,
       "cache_write_tokens": 75576,
-      "headline_total": 188469,
-      "input_tokens": 168137,
-      "output_tokens": 16598,
-      "reasoning_tokens": 3734,
-      "session_count": 5,
+      "headline_total": 341453,
+      "input_tokens": 313590,
+      "output_tokens": 22436,
+      "reasoning_tokens": 5427,
+      "session_count": 9,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "9fa056747441abb0ae5aca0f63c53934d99302192694d4548a3b51dc1d8d1763",
+  "checksum": "d71ee9257e65de849ecb3fa9af4242d9225bb389ddfc2c78863bca5ca98a3a2c",
   "date": "2026-12-08",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {},
   "mcp_tools": {},
   "models": {
-    "claude-haiku-5-5": 55199,
-    "claude-opus-5-5": 48812099,
+    "claude-haiku-5-5": 84600,
+    "claude-opus-5-5": 54768259,
     "gemini-4-neon-high": 2852,
-    "gpt-6.1-terra": 3714727
+    "gpt-6.1-terra": 4202175
   },
   "schema_version": 2,
   "skills": {
@@ -49,8 +49,11 @@
     "dataviz": 1,
     "hwp": 2,
     "playwriter": 2,
+    "plugin:ponytail:ponytail": 1,
+    "research-knowledge-workflows": 2,
     "session-librarian": 1,
     "superpowers:brainstorming": 3,
+    "using-superpowers": 3,
     "visual-artifact-design": 2
   }
 }
