@@ -21,23 +21,24 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 5078422,
+      "cache_read_tokens": 6616342,
       "cache_write_tokens": 185785,
-      "headline_total": 102739,
-      "input_tokens": 20967,
-      "output_tokens": 55151,
-      "reasoning_tokens": 26621,
-      "session_count": 4,
+      "headline_total": 388532,
+      "input_tokens": 296496,
+      "output_tokens": 64030,
+      "reasoning_tokens": 28006,
+      "session_count": 8,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "b188229a8917b1b00be024f5a3a323c17b928dc53d02ccce15d319e3048be93b",
+  "checksum": "abf3ac970525b8b33e9fcbcf4ce2c4a991e519020f2f5d01fa43a7ab31f34544",
   "date": "2026-12-09",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {
     "editor_paseo_4c34d5bc": 4,
     "editor_paseo_59d55d07": 8,
     "editor_paseo_645d6f7e": 23,
+    "editor_paseo_b4eacf7b": 2,
     "paseo": 2
   },
   "mcp_tools": {
@@ -48,14 +49,22 @@
     "editor_paseo_645d6f7e/follow_needs_you": 12,
     "editor_paseo_645d6f7e/follow_record_answer": 1,
     "editor_paseo_645d6f7e/follow_sync_workspace": 10,
+    "editor_paseo_b4eacf7b/follow_needs_you": 1,
+    "editor_paseo_b4eacf7b/follow_sync_workspace": 1,
     "paseo/follow_needs_you": 1,
     "paseo/follow_workspace_status": 1
   },
   "models": {
     "claude-opus-4-8[1m]": 5149100,
     "claude-opus-5-5": 2039774,
-    "gpt-6.1-terra-900k": 158945
+    "gpt-6.1-terra": 1428227,
+    "gpt-6.1-terra-900k": 554431
   },
   "schema_version": 2,
-  "skills": {}
+  "skills": {
+    "apple-app-automation": 3,
+    "apple-calendar": 3,
+    "daily-ai-agent-job-search": 1,
+    "korea-weather": 2
+  }
 }

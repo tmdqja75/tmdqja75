@@ -1,0 +1,96 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 31373022,
+      "cache_write_tokens": 854224,
+      "headline_total": 211255,
+      "input_tokens": 436,
+      "output_tokens": 210819,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 46383989,
+      "cache_write_tokens": 448528,
+      "headline_total": 1700623,
+      "input_tokens": 1520493,
+      "output_tokens": 140032,
+      "reasoning_tokens": 40098,
+      "session_count": 14,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "0b43c25f07f69d7094b21a833aa28c5a4ab5dd3a79dae7c8b3adf10d76978a78",
+  "date": "2026-12-10",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_4ef4ee19": 1,
+    "editor_paseo_59d55d07": 5,
+    "editor_paseo_5f374c3b": 20,
+    "editor_paseo_7d1c536f": 13,
+    "editor_paseo_9bc23aaf": 16,
+    "editor_paseo_a2dd2de6": 5,
+    "editor_paseo_ea875c3b": 13,
+    "paseo": 1
+  },
+  "mcp_tools": {
+    "editor_paseo_4ef4ee19/follow_needs_you": 1,
+    "editor_paseo_59d55d07/follow_needs_you": 3,
+    "editor_paseo_59d55d07/follow_sync_workspace": 2,
+    "editor_paseo_5f374c3b/follow_needs_you": 12,
+    "editor_paseo_5f374c3b/follow_sync_workspace": 8,
+    "editor_paseo_7d1c536f/create_agent": 2,
+    "editor_paseo_7d1c536f/follow_sync_workspace": 4,
+    "editor_paseo_7d1c536f/get_agent_activity": 2,
+    "editor_paseo_7d1c536f/list_models": 1,
+    "editor_paseo_7d1c536f/list_providers": 1,
+    "editor_paseo_7d1c536f/list_workspaces": 1,
+    "editor_paseo_7d1c536f/send_agent_prompt": 2,
+    "editor_paseo_9bc23aaf/follow_needs_you": 3,
+    "editor_paseo_9bc23aaf/follow_sync_workspace": 13,
+    "editor_paseo_a2dd2de6/follow_needs_you": 3,
+    "editor_paseo_a2dd2de6/follow_record_answer": 1,
+    "editor_paseo_a2dd2de6/follow_sync_workspace": 1,
+    "editor_paseo_ea875c3b/follow_find_action": 2,
+    "editor_paseo_ea875c3b/follow_needs_you": 2,
+    "editor_paseo_ea875c3b/follow_note_question": 1,
+    "editor_paseo_ea875c3b/follow_sync_workspace": 8,
+    "paseo/get_agent_activity": 1
+  },
+  "models": {
+    "claude-opus-4-8[1m]": 7901673,
+    "claude-opus-5-5": 32501441,
+    "claude-opus-5[1m]": 161380,
+    "gpt-6.1-terra": 40407147
+  },
+  "schema_version": 2,
+  "skills": {
+    "agent-reach": 1,
+    "autonomous-coding-agents": 1,
+    "brainstorming": 2,
+    "docker-compose-service-maintenance": 3,
+    "external-platform-automation": 4,
+    "graphify": 3,
+    "hermes-agent": 10,
+    "hwp": 1,
+    "k-skill:hwp": 1,
+    "k-skill:rhwp-edit": 1,
+    "native-mcp": 1,
+    "phone-harness": 1,
+    "playwriter": 5,
+    "research-workflows": 4,
+    "software-development-lifecycle": 12,
+    "vercel-react-best-practices": 2
+  }
+}
