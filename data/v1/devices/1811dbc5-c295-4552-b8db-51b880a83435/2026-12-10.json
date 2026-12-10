@@ -1,0 +1,57 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 58586967,
+      "cache_write_tokens": 1401560,
+      "headline_total": 231539,
+      "input_tokens": 678,
+      "output_tokens": 230861,
+      "reasoning_tokens": 0,
+      "session_count": 4,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 218409,
+      "cache_write_tokens": 53852,
+      "headline_total": 3519,
+      "input_tokens": 637,
+      "output_tokens": 1993,
+      "reasoning_tokens": 889,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "09236b4bc90f4c01eb057627405362ccef2fe2fd8cc26fe21b27cb3db5efed9f",
+  "date": "2026-12-10",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "paseo": 34
+  },
+  "mcp_tools": {
+    "paseo/follow_declare_done": 1,
+    "paseo/follow_needs_you": 12,
+    "paseo/follow_note_question": 5,
+    "paseo/follow_record_answer": 1,
+    "paseo/follow_show_card": 1,
+    "paseo/follow_sync_workspace": 12,
+    "paseo/follow_workspace_status": 2
+  },
+  "models": {
+    "claude-haiku-5-5": 53745,
+    "claude-opus-5-5": 60442101
+  },
+  "schema_version": 2,
+  "skills": {
+    "hwp": 1
+  }
+}
