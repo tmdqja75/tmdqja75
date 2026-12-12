@@ -21,17 +21,17 @@
       "source_status": "available_with_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 18204288,
-      "cache_write_tokens": 0,
-      "headline_total": 947962,
-      "input_tokens": 903751,
-      "output_tokens": 40367,
-      "reasoning_tokens": 3844,
-      "session_count": 13,
+      "cache_read_tokens": 21369579,
+      "cache_write_tokens": 162662,
+      "headline_total": 1175122,
+      "input_tokens": 1102773,
+      "output_tokens": 62162,
+      "reasoning_tokens": 10187,
+      "session_count": 16,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "dfe5543ddb5503d1ebad4095cf783ab64365786f65b27e4e713926c507060a3d",
+  "checksum": "7c229943502208f5bfc61f49b29f6c98a2ccc7a2636a0ebd4772316ce61113bb",
   "date": "2026-12-11",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {
@@ -87,18 +87,19 @@
     "paseo/get_agent_activity": 2
   },
   "models": {
-    "claude-opus-5-5": 132779559,
+    "claude-opus-5-5": 134917916,
     "claude-sonnet-5-5": 774724,
-    "gpt-6.1-terra": 16962408,
+    "gpt-6.1-terra": 18379164,
     "gpt-6.1-terra-900k": 2189842,
     "gpt-6.2-astra": 5459254
   },
   "schema_version": 2,
   "skills": {
-    "apple-app-automation": 2,
-    "apple-calendar": 2,
+    "apple-app-automation": 3,
+    "apple-calendar": 3,
     "autonomous-coding-agents": 1,
     "brainstorming": 1,
+    "daily-ai-agent-job-search": 1,
     "external-platform-automation": 3,
     "grammar-checker": 1,
     "graphify": 4,
@@ -106,7 +107,7 @@
     "hermes-desktop-plugins": 4,
     "hwp": 4,
     "kcl-hangul-writing": 1,
-    "korea-weather": 1,
+    "korea-weather": 2,
     "korean-humanizer": 3,
     "macos-computer-use": 1,
     "media-content-workflows": 1,
