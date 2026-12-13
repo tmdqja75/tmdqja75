@@ -1,0 +1,52 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 2518824,
+      "cache_write_tokens": 244933,
+      "headline_total": 16963,
+      "input_tokens": 104,
+      "output_tokens": 16859,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 976896,
+      "cache_write_tokens": 28934,
+      "headline_total": 73048,
+      "input_tokens": 69617,
+      "output_tokens": 3300,
+      "reasoning_tokens": 131,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "049425305165428614160910e67b3ba4952e024b49d1de0a687d04e2abde4434",
+  "date": "2026-12-13",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "paseo": 2
+  },
+  "mcp_tools": {
+    "paseo/follow_note_question": 1,
+    "paseo/follow_workspace_status": 1
+  },
+  "models": {
+    "claude-opus-5-5": 2810117,
+    "gpt-6.1-terra": 1049481
+  },
+  "schema_version": 2,
+  "skills": {
+    "playwriter": 1
+  }
+}
