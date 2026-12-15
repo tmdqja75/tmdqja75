@@ -1,11 +1,11 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 4219110,
-      "cache_write_tokens": 276442,
-      "headline_total": 47822,
-      "input_tokens": 176,
-      "output_tokens": 47646,
+      "cache_read_tokens": 8130816,
+      "cache_write_tokens": 506054,
+      "headline_total": 77175,
+      "input_tokens": 264,
+      "output_tokens": 76911,
       "reasoning_tokens": 0,
       "session_count": 2,
       "source_status": "available_with_activity"
@@ -21,17 +21,17 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 91403392,
+      "cache_read_tokens": 92778496,
       "cache_write_tokens": 30431,
-      "headline_total": 2047193,
-      "input_tokens": 1883525,
-      "output_tokens": 143427,
-      "reasoning_tokens": 20241,
-      "session_count": 12,
+      "headline_total": 2262510,
+      "input_tokens": 2086578,
+      "output_tokens": 152743,
+      "reasoning_tokens": 23189,
+      "session_count": 15,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "673366ee50c570908da0464e64b68881372e50f0b2e017430bf585e1939e9633",
+  "checksum": "28f10c6f73d6d9aad9a3abc1dffbeecf0eb054eead5f482aff731b98f310a38c",
   "date": "2026-12-14",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {
@@ -42,7 +42,7 @@
     "editor_paseo_73bc3b07": 9,
     "editor_paseo_77c8778c": 18,
     "editor_paseo_b8b78060": 3,
-    "paseo": 10
+    "paseo": 18
   },
   "mcp_tools": {
     "editor_paseo_1956c3e4/follow_needs_you": 6,
@@ -66,25 +66,30 @@
     "paseo/follow_acknowledge_batch": 1,
     "paseo/follow_enroll_workspace": 1,
     "paseo/follow_link_item": 1,
-    "paseo/follow_needs_you": 2,
-    "paseo/follow_sync_workspace": 4,
+    "paseo/follow_needs_you": 5,
+    "paseo/follow_show_card": 2,
+    "paseo/follow_sync_workspace": 7,
     "paseo/follow_workspace_status": 1
   },
   "models": {
-    "claude-opus-5-5": 3725114,
+    "claude-opus-5-5": 7895785,
     "claude-sonnet-5-5": 849154,
-    "gpt-6.1-terra": 28710020,
+    "gpt-6.1-terra": 30300441,
     "gpt-6.1-terra-900k": 64740102
   },
   "schema_version": 2,
   "skills": {
     "anatomy": 2,
+    "apple-app-automation": 1,
+    "apple-calendar": 1,
     "brainstorming": 8,
+    "daily-ai-agent-job-search": 1,
     "external-platform-automation": 4,
     "graphify": 3,
-    "hermes-agent": 13,
+    "hermes-agent": 14,
     "hermes-desktop-plugins": 3,
     "hwp": 4,
+    "korea-weather": 1,
     "lecture-content-organization": 3,
     "macos-computer-use": 2,
     "media-content-workflows": 1,
