@@ -1,44 +1,44 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 189670541,
-      "cache_write_tokens": 3230439,
-      "headline_total": 736799,
-      "input_tokens": 2298,
-      "output_tokens": 734501,
+      "cache_read_tokens": 190615517,
+      "cache_write_tokens": 3340950,
+      "headline_total": 745167,
+      "input_tokens": 2322,
+      "output_tokens": 742845,
       "reasoning_tokens": 0,
-      "session_count": 6,
+      "session_count": 7,
       "source_status": "available_with_activity"
     },
     "codex": {
-      "cache_read_tokens": 12327678,
+      "cache_read_tokens": 12475567,
       "cache_write_tokens": 0,
-      "headline_total": 12597539,
-      "input_tokens": 12565751,
-      "output_tokens": 30719,
-      "reasoning_tokens": 1069,
-      "session_count": 2,
+      "headline_total": 12788603,
+      "input_tokens": 12755997,
+      "output_tokens": 31376,
+      "reasoning_tokens": 1230,
+      "session_count": 3,
       "source_status": "available_with_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 17382468,
+      "cache_read_tokens": 17451844,
       "cache_write_tokens": 87615,
-      "headline_total": 380052,
-      "input_tokens": 348648,
-      "output_tokens": 27848,
-      "reasoning_tokens": 3556,
-      "session_count": 5,
+      "headline_total": 456341,
+      "input_tokens": 412580,
+      "output_tokens": 36127,
+      "reasoning_tokens": 7634,
+      "session_count": 6,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "2ad7580c9880648cce13824a45decc6770f7731a7886d078acd299bdd2fd0b15",
+  "checksum": "6c1c8967fa464a4a6bc810f7c90cd9df04099d859d5e764bfbe50b6779aaf0a4",
   "date": "2026-12-15",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
     "editor_paseo_5d40684c": 2,
     "editor_paseo_c88d8fbc": 9,
     "editor_paseo_e970135e": 17,
-    "paseo": 59
+    "paseo": 62
   },
   "mcp_tools": {
     "editor_paseo_5d40684c/follow_sync_workspace": 2,
@@ -47,27 +47,29 @@
     "editor_paseo_e970135e/follow_sync_workspace": 13,
     "paseo/create_agent": 3,
     "paseo/follow_enroll_workspace": 1,
-    "paseo/follow_needs_you": 17,
+    "paseo/follow_needs_you": 18,
     "paseo/follow_note_question": 5,
     "paseo/follow_record_answer": 3,
     "paseo/follow_register_pr": 1,
     "paseo/follow_show_card": 4,
-    "paseo/follow_sync_workspace": 17,
-    "paseo/follow_update_obligation": 3,
+    "paseo/follow_sync_workspace": 18,
+    "paseo/follow_update_obligation": 4,
     "paseo/follow_wait_for_checks": 1,
     "paseo/follow_workspace_status": 3,
     "paseo/list_models": 1
   },
   "models": {
-    "claude-haiku-5-5": 57839,
-    "claude-opus-5-5": 193944139,
-    "gpt-6.1-terra": 30083475
+    "claude-haiku-5-5": 88490,
+    "claude-opus-5-5": 194977343,
+    "gpt-6-luna": 191064,
+    "gpt-6.1-terra": 30229140
   },
   "schema_version": 2,
   "skills": {
     "agent-browser": 2,
     "personal-skill-authoring": 1,
     "playwriter": 21,
+    "research-knowledge-workflows": 1,
     "writing-skills": 1
   }
 }

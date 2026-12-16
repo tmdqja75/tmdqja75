@@ -1,0 +1,83 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 71492670,
+      "cache_write_tokens": 2079987,
+      "headline_total": 410750,
+      "input_tokens": 996,
+      "output_tokens": 409754,
+      "reasoning_tokens": 0,
+      "session_count": 5,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 29017,
+      "input_tokens": 29004,
+      "output_tokens": 13,
+      "reasoning_tokens": 0,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 39461041,
+      "cache_write_tokens": 33455,
+      "headline_total": 652052,
+      "input_tokens": 543440,
+      "output_tokens": 87651,
+      "reasoning_tokens": 20961,
+      "session_count": 6,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "14551dffbbbd07c38a4fc8856456800b8a368323c309032c3e50be169ab25b72",
+  "date": "2026-12-16",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "editor_paseo_971f23ea": 56,
+    "editor_paseo_ad26f129": 15,
+    "paseo": 65
+  },
+  "mcp_tools": {
+    "editor_paseo_971f23ea/follow_ask_question": 3,
+    "editor_paseo_971f23ea/follow_find_action": 2,
+    "editor_paseo_971f23ea/follow_note_question": 6,
+    "editor_paseo_971f23ea/follow_record_answer": 4,
+    "editor_paseo_971f23ea/follow_sync_workspace": 40,
+    "editor_paseo_971f23ea/follow_workspace_status": 1,
+    "editor_paseo_ad26f129/follow_needs_you": 4,
+    "editor_paseo_ad26f129/follow_sync_workspace": 11,
+    "paseo/follow_ask_question": 1,
+    "paseo/follow_enroll_workspace": 1,
+    "paseo/follow_needs_you": 16,
+    "paseo/follow_note_question": 10,
+    "paseo/follow_record_answer": 2,
+    "paseo/follow_register_pr": 1,
+    "paseo/follow_sync_workspace": 24,
+    "paseo/follow_update_obligation": 8,
+    "paseo/follow_wait_for_checks": 1,
+    "paseo/follow_workspace_status": 1
+  },
+  "models": {
+    "claude-haiku-5-5": 55510,
+    "claude-opus-5-5": 73994680,
+    "gpt-6.1-terra": 40108782
+  },
+  "schema_version": 2,
+  "skills": {
+    "(hidden)": 12,
+    "brainstorming": 16,
+    "dispatching-parallel-agents": 1,
+    "hwp": 1,
+    "korea-weather": 1,
+    "plugin:ponytail:ponytail": 5,
+    "research-knowledge-workflows": 1,
+    "software-development-lifecycle": 2,
+    "systematic-debugging": 2,
+    "test-driven-development": 12,
+    "three": 1,
+    "using-superpowers": 4,
+    "verification-before-completion": 13
+  }
+}
