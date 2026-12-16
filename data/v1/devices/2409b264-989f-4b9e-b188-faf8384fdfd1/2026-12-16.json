@@ -1,0 +1,67 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 117969072,
+      "cache_write_tokens": 4167082,
+      "headline_total": 487513,
+      "input_tokens": 1200,
+      "output_tokens": 486313,
+      "reasoning_tokens": 0,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 12783026,
+      "cache_write_tokens": 30435,
+      "headline_total": 566340,
+      "input_tokens": 525514,
+      "output_tokens": 36633,
+      "reasoning_tokens": 4193,
+      "session_count": 7,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "ee986f67b3375de9c51d8ecf02380b8594822ab7b73bb60d58d8ecee446a583b",
+  "date": "2026-12-16",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "paseo": 85
+  },
+  "mcp_tools": {
+    "paseo/follow_declare_done": 2,
+    "paseo/follow_link_item": 1,
+    "paseo/follow_needs_you": 33,
+    "paseo/follow_note_question": 11,
+    "paseo/follow_register_pr": 3,
+    "paseo/follow_sync_workspace": 34,
+    "paseo/follow_workspace_status": 1
+  },
+  "models": {
+    "claude-opus-5-5": 122654565,
+    "gpt-6.1-terra": 13348903
+  },
+  "schema_version": 2,
+  "skills": {
+    "apple-app-automation": 1,
+    "bunjang-search": 1,
+    "danawa-price-search": 1,
+    "hermes-agent": 4,
+    "hwp": 2,
+    "microsoft-office": 2,
+    "playwriter": 5,
+    "productivity-workspace-automation": 2,
+    "rhwp-advanced": 2,
+    "rhwp-edit": 11,
+    "software-development-lifecycle": 2
+  }
+}
