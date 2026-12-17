@@ -1,0 +1,74 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 156299035,
+      "cache_write_tokens": 4562568,
+      "headline_total": 1523857,
+      "input_tokens": 2120,
+      "output_tokens": 1521737,
+      "reasoning_tokens": 0,
+      "session_count": 12,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 375799,
+      "cache_write_tokens": 60718,
+      "headline_total": 51787,
+      "input_tokens": 47450,
+      "output_tokens": 3642,
+      "reasoning_tokens": 695,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "f8c62877f3b19f437fe852daf14d0f731750d02812d83fcdbf70d6eeda6405ad",
+  "date": "2026-12-17",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "editor_paseo_971f23ea": 62,
+    "paseo": 53
+  },
+  "mcp_tools": {
+    "editor_paseo_971f23ea/follow_needs_you": 21,
+    "editor_paseo_971f23ea/follow_note_question": 3,
+    "editor_paseo_971f23ea/follow_record_answer": 1,
+    "editor_paseo_971f23ea/follow_sync_workspace": 35,
+    "editor_paseo_971f23ea/follow_workspace_status": 2,
+    "paseo/create_agent": 4,
+    "paseo/follow_needs_you": 1,
+    "paseo/follow_note_question": 9,
+    "paseo/follow_sync_workspace": 31,
+    "paseo/follow_update_obligation": 2,
+    "paseo/follow_workspace_status": 2,
+    "paseo/list_models": 1,
+    "paseo/list_providers": 1,
+    "paseo/render_ui": 2
+  },
+  "models": {
+    "claude-haiku-5-5": 55596,
+    "claude-opus-5-5": 162621097,
+    "gpt-6.1-terra": 197071
+  },
+  "schema_version": 2,
+  "skills": {
+    "(hidden)": 7,
+    "brainstorming": 6,
+    "hwp": 3,
+    "mlops-model-operations": 11,
+    "playwriter": 1,
+    "systematic-debugging": 3,
+    "test-driven-development": 13,
+    "using-superpowers": 1,
+    "verification-before-completion": 12
+  }
+}
