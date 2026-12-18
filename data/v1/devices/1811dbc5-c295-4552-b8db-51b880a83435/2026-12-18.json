@@ -1,0 +1,72 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 185260118,
+      "cache_write_tokens": 5700501,
+      "headline_total": 993482,
+      "input_tokens": 2090,
+      "output_tokens": 991392,
+      "reasoning_tokens": 0,
+      "session_count": 8,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 31865723,
+      "cache_write_tokens": 52635,
+      "headline_total": 817822,
+      "input_tokens": 763470,
+      "output_tokens": 45971,
+      "reasoning_tokens": 8381,
+      "session_count": 9,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "81c8632f78087f99cee0d43cc7dbd2086ae6e2e91db703e7f137aab89e51a9c3",
+  "date": "2026-12-18",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "editor_paseo_dd5e389c": 4,
+    "paseo": 74
+  },
+  "mcp_tools": {
+    "editor_paseo_dd5e389c/follow_find_action": 2,
+    "editor_paseo_dd5e389c/follow_sync_workspace": 2,
+    "paseo/create_agent": 13,
+    "paseo/follow_acknowledge_batch": 1,
+    "paseo/follow_needs_you": 18,
+    "paseo/follow_sync_workspace": 20,
+    "paseo/follow_update_obligation": 1,
+    "paseo/inspect_provider": 1,
+    "paseo/list_models": 1,
+    "paseo/send_agent_prompt": 19
+  },
+  "models": {
+    "<synthetic>": 0,
+    "claude-haiku-5-5": 58955,
+    "claude-opus-5-5": 146451623,
+    "claude-sonnet-5-5": 45598193,
+    "gpt-6.1-terra": 32581510
+  },
+  "schema_version": 2,
+  "skills": {
+    "agent-browser": 2,
+    "dispatching-parallel-agents": 2,
+    "hwp": 9,
+    "playwriter": 3,
+    "plugin:ponytail:ponytail": 1,
+    "rhwp-advanced": 5,
+    "rhwp-edit": 11,
+    "using-superpowers": 8,
+    "verification-before-completion": 7
+  }
+}

@@ -1,13 +1,13 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 156299035,
-      "cache_write_tokens": 4562568,
-      "headline_total": 1523857,
-      "input_tokens": 2120,
-      "output_tokens": 1521737,
+      "cache_read_tokens": 162446216,
+      "cache_write_tokens": 5065389,
+      "headline_total": 1541766,
+      "input_tokens": 2228,
+      "output_tokens": 1539538,
       "reasoning_tokens": 0,
-      "session_count": 12,
+      "session_count": 13,
       "source_status": "available_with_activity"
     },
     "codex": {
@@ -31,12 +31,12 @@
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "f8c62877f3b19f437fe852daf14d0f731750d02812d83fcdbf70d6eeda6405ad",
+  "checksum": "a7faecc0ad1101be14d8e68b11015f917a218acfa3adf7c78ce396d54d24d087",
   "date": "2026-12-17",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
     "editor_paseo_971f23ea": 62,
-    "paseo": 53
+    "paseo": 66
   },
   "mcp_tools": {
     "editor_paseo_971f23ea/follow_needs_you": 21,
@@ -45,18 +45,20 @@
     "editor_paseo_971f23ea/follow_sync_workspace": 35,
     "editor_paseo_971f23ea/follow_workspace_status": 2,
     "paseo/create_agent": 4,
-    "paseo/follow_needs_you": 1,
-    "paseo/follow_note_question": 9,
-    "paseo/follow_sync_workspace": 31,
-    "paseo/follow_update_obligation": 2,
+    "paseo/follow_needs_you": 6,
+    "paseo/follow_note_question": 11,
+    "paseo/follow_register_pr": 1,
+    "paseo/follow_sync_workspace": 34,
+    "paseo/follow_update_obligation": 3,
+    "paseo/follow_wait_for_checks": 1,
     "paseo/follow_workspace_status": 2,
     "paseo/list_models": 1,
     "paseo/list_providers": 1,
     "paseo/render_ui": 2
   },
   "models": {
-    "claude-haiku-5-5": 55596,
-    "claude-opus-5-5": 162621097,
+    "claude-haiku-5-5": 86848,
+    "claude-opus-5-5": 169257756,
     "gpt-6.1-terra": 197071
   },
   "schema_version": 2,
