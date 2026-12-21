@@ -1,0 +1,69 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 108933084,
+      "cache_write_tokens": 7893529,
+      "headline_total": 856136,
+      "input_tokens": 1334,
+      "output_tokens": 854802,
+      "reasoning_tokens": 0,
+      "session_count": 5,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 32371,
+      "headline_total": 571,
+      "input_tokens": 356,
+      "output_tokens": 158,
+      "reasoning_tokens": 57,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "51c3b11ded71f0cfb81c2e1b6c31a24a60256ae56ccc09bd7bc10422d8364a75",
+  "date": "2026-12-21",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "notion": 12,
+    "paseo": 39,
+    "playwright": 13
+  },
+  "mcp_tools": {
+    "notion/notion-fetch": 6,
+    "notion/notion-get-context": 2,
+    "notion/notion-search": 4,
+    "paseo/follow_ask_question": 2,
+    "paseo/follow_enroll_workspace": 1,
+    "paseo/follow_link_item": 1,
+    "paseo/follow_needs_you": 8,
+    "paseo/follow_note_question": 6,
+    "paseo/follow_sync_workspace": 17,
+    "paseo/follow_workspace_status": 4,
+    "playwright/browser_run_code_unsafe": 13
+  },
+  "models": {
+    "claude-haiku-5-5": 60269,
+    "claude-opus-5-5": 117655422
+  },
+  "schema_version": 2,
+  "skills": {
+    "langchain-fundamentals": 1,
+    "langgraph-fundamentals": 1,
+    "superpowers:brainstorming": 2,
+    "superpowers:executing-plans": 1,
+    "superpowers:test-driven-development": 1,
+    "superpowers:using-git-worktrees": 1,
+    "superpowers:writing-plans": 1
+  }
+}
