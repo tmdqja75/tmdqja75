@@ -1,0 +1,67 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 4472846,
+      "cache_write_tokens": 899478,
+      "headline_total": 98723,
+      "input_tokens": 124,
+      "output_tokens": 98599,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 3043552,
+      "cache_write_tokens": 42216,
+      "headline_total": 361275,
+      "input_tokens": 305124,
+      "output_tokens": 39955,
+      "reasoning_tokens": 16196,
+      "session_count": 9,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "f8fdf3f220387a104c78c9ddadad84875957be9bf9de064b134a9d28200c106a",
+  "date": "2026-12-21",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "paseo": 7
+  },
+  "mcp_tools": {
+    "paseo/follow_declare_done": 1,
+    "paseo/follow_enroll_workspace": 1,
+    "paseo/follow_needs_you": 2,
+    "paseo/follow_sync_workspace": 2,
+    "paseo/follow_workspace_status": 1
+  },
+  "models": {
+    "claude-opus-5-5": 5577932,
+    "gpt-6.1-terra": 1493181,
+    "gpt-6.2-sol": 1846977
+  },
+  "schema_version": 2,
+  "skills": {
+    "brainstorming": 2,
+    "creative:visual-design-artifacts": 1,
+    "docker-compose-service-maintenance": 1,
+    "electric-guitar-band-practice": 1,
+    "hermes-agent": 1,
+    "media:electric-guitar-band-practice": 1,
+    "playwriter": 1,
+    "research-workflows": 4,
+    "research:research-workflows": 1,
+    "software-development-lifecycle": 2,
+    "software-development:software-development-lifecycle": 1,
+    "visual-design-artifacts": 1
+  }
+}
