@@ -1,0 +1,73 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 2240063,
+      "cache_write_tokens": 201539,
+      "headline_total": 16149,
+      "input_tokens": 114,
+      "output_tokens": 16035,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 38101683,
+      "cache_write_tokens": 31089,
+      "headline_total": 2087887,
+      "input_tokens": 1966025,
+      "output_tokens": 111929,
+      "reasoning_tokens": 9933,
+      "session_count": 23,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "31514db717bfc9eca2d8ec8dd1b8214ccf3d8f581b89c7039a4da8c706118426",
+  "date": "2026-12-22",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_5bf5b368": 13,
+    "editor_paseo_7a7d8c1b": 8,
+    "editor_paseo_a96345b0": 2,
+    "paseo": 4
+  },
+  "mcp_tools": {
+    "editor_paseo_5bf5b368/follow_sync_workspace": 13,
+    "editor_paseo_7a7d8c1b/follow_needs_you": 3,
+    "editor_paseo_7a7d8c1b/follow_sync_workspace": 5,
+    "editor_paseo_a96345b0/follow_needs_you": 1,
+    "editor_paseo_a96345b0/follow_sync_workspace": 1,
+    "paseo/follow_note_question": 1,
+    "paseo/follow_sync_workspace": 3
+  },
+  "models": {
+    "claude-opus-5-5": 1210512,
+    "claude-sonnet-5-5": 1278791,
+    "gpt-6.1-terra": 26423011,
+    "gpt-6.1-terra-900k": 13766096
+  },
+  "schema_version": 2,
+  "skills": {
+    "apple:apple-app-automation": 1,
+    "brainstorming": 2,
+    "hwp": 20,
+    "k-skill:hwp": 3,
+    "k-skill:rhwp-advanced": 1,
+    "k-skill:rhwp-edit": 2,
+    "playwriter": 1,
+    "quality-assurance-review-workflows": 1,
+    "research-workflows": 7,
+    "rhwp-advanced": 9,
+    "rhwp-edit": 13,
+    "writing-and-voice-editing": 1
+  }
+}
