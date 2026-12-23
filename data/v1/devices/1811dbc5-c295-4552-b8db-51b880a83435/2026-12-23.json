@@ -1,0 +1,70 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 35221580,
+      "cache_write_tokens": 1420484,
+      "headline_total": 319312,
+      "input_tokens": 504,
+      "output_tokens": 318808,
+      "reasoning_tokens": 0,
+      "session_count": 4,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 1881756,
+      "cache_write_tokens": 32602,
+      "headline_total": 325120,
+      "input_tokens": 294813,
+      "output_tokens": 22850,
+      "reasoning_tokens": 7457,
+      "session_count": 7,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "50a9c192b39add17d3298afcbd583b5e10aa5e0c1680db6772a25a3b74bdc12f",
+  "date": "2026-12-23",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "Claude_Browser": 17,
+    "ccd_turn": 30
+  },
+  "mcp_tools": {
+    "Claude_Browser/browser_batch": 12,
+    "Claude_Browser/computer": 1,
+    "Claude_Browser/javascript_tool": 1,
+    "Claude_Browser/navigate": 1,
+    "Claude_Browser/preview_start": 1,
+    "Claude_Browser/tabs_context": 1,
+    "ccd_turn/update_plan": 22,
+    "ccd_turn/wrap_up": 8
+  },
+  "models": {
+    "claude-haiku-5-5": 58779,
+    "claude-opus-5-5": 33204,
+    "claude-opus-5-6": 36902597,
+    "gpt-6.1-terra": 2206274
+  },
+  "schema_version": 2,
+  "skills": {
+    "(hidden)": 1,
+    "anthropic-skills:pptx": 1,
+    "dataviz": 1,
+    "executing-plans": 1,
+    "hyperframes": 1,
+    "plugin:ponytail:ponytail": 3,
+    "research-knowledge-workflows": 2,
+    "systematic-debugging": 2,
+    "using-superpowers": 2,
+    "verification-before-completion": 1
+  }
+}
