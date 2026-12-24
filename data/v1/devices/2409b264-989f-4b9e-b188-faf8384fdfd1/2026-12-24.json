@@ -1,0 +1,58 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 2881589,
+      "cache_write_tokens": 62857,
+      "headline_total": 289736,
+      "input_tokens": 274517,
+      "output_tokens": 12808,
+      "reasoning_tokens": 2411,
+      "session_count": 5,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "f1479c1055c3c296754119a69c34cc3d85a80fd86499b0cf2786de5ea564c3b3",
+  "date": "2026-12-24",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_967ecdde": 5
+  },
+  "mcp_tools": {
+    "editor_paseo_967ecdde/follow_needs_you": 2,
+    "editor_paseo_967ecdde/follow_record_answer": 1,
+    "editor_paseo_967ecdde/follow_sync_workspace": 2
+  },
+  "models": {
+    "claude-opus-5-5": 223900,
+    "gpt-6.1-terra": 3010282
+  },
+  "schema_version": 2,
+  "skills": {
+    "apple-app-automation": 2,
+    "apple-calendar": 1,
+    "daily-ai-agent-job-search": 1,
+    "k-skill:hwp": 1,
+    "korea-weather": 1,
+    "playwriter": 1
+  }
+}
