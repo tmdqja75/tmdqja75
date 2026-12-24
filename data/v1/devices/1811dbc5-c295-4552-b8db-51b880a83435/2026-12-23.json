@@ -1,13 +1,13 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 35221580,
-      "cache_write_tokens": 1420484,
-      "headline_total": 319312,
-      "input_tokens": 504,
-      "output_tokens": 318808,
+      "cache_read_tokens": 35230583,
+      "cache_write_tokens": 1441697,
+      "headline_total": 319396,
+      "input_tokens": 506,
+      "output_tokens": 318890,
       "reasoning_tokens": 0,
-      "session_count": 4,
+      "session_count": 5,
       "source_status": "available_with_activity"
     },
     "codex": {
@@ -31,7 +31,7 @@
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "50a9c192b39add17d3298afcbd583b5e10aa5e0c1680db6772a25a3b74bdc12f",
+  "checksum": "8c2021e5b1e8e9b9db9d410ea75b5a1c37622581d82d7e6a9227ad5a6ce33e4d",
   "date": "2026-12-23",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
@@ -49,7 +49,7 @@
     "ccd_turn/wrap_up": 8
   },
   "models": {
-    "claude-haiku-5-5": 58779,
+    "claude-haiku-5-5": 89079,
     "claude-opus-5-5": 33204,
     "claude-opus-5-6": 36902597,
     "gpt-6.1-terra": 2206274
