@@ -1,0 +1,59 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 19095769,
+      "cache_write_tokens": 1094119,
+      "headline_total": 217963,
+      "input_tokens": 332,
+      "output_tokens": 217631,
+      "reasoning_tokens": 0,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 4953129,
+      "cache_write_tokens": 0,
+      "headline_total": 5151599,
+      "input_tokens": 5128606,
+      "output_tokens": 20644,
+      "reasoning_tokens": 2349,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 150857,
+      "cache_write_tokens": 29744,
+      "headline_total": 67929,
+      "input_tokens": 66994,
+      "output_tokens": 896,
+      "reasoning_tokens": 39,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "70c902ac8f02e23b3bb1371c5e9024aef2485a2546ce5df31ffaa30e6f355fb2",
+  "date": "2026-12-25",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "paseo": 10
+  },
+  "mcp_tools": {
+    "paseo/follow_declare_done": 1,
+    "paseo/follow_link_item": 1,
+    "paseo/follow_needs_you": 3,
+    "paseo/follow_sync_workspace": 3,
+    "paseo/follow_workspace_status": 2
+  },
+  "models": {
+    "claude-opus-5-5": 30207,
+    "claude-opus-5-6": 20407851,
+    "codex-auto-review": 644942,
+    "gpt-6.1-terra": 218323,
+    "gpt-6.3-astra": 4506657
+  },
+  "schema_version": 2,
+  "skills": {
+    "playwriter": 1,
+    "watch:watch": 1
+  }
+}

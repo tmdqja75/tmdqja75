@@ -21,17 +21,17 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 2881589,
+      "cache_read_tokens": 2912445,
       "cache_write_tokens": 62857,
-      "headline_total": 289736,
-      "input_tokens": 274517,
-      "output_tokens": 12808,
-      "reasoning_tokens": 2411,
-      "session_count": 5,
+      "headline_total": 330227,
+      "input_tokens": 314632,
+      "output_tokens": 13176,
+      "reasoning_tokens": 2419,
+      "session_count": 7,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "f1479c1055c3c296754119a69c34cc3d85a80fd86499b0cf2786de5ea564c3b3",
+  "checksum": "591c1688215af0aae16b47ee3c97d8dfd30da7f1cd11f7260478ab3bc0394317",
   "date": "2026-12-24",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {
@@ -44,15 +44,16 @@
   },
   "models": {
     "claude-opus-5-5": 223900,
-    "gpt-6.1-terra": 3010282
+    "gpt-6.1-terra": 3081629
   },
   "schema_version": 2,
   "skills": {
-    "apple-app-automation": 2,
-    "apple-calendar": 1,
-    "daily-ai-agent-job-search": 1,
+    "apple-app-automation": 3,
+    "apple-calendar": 2,
+    "daily-ai-agent-job-search": 2,
     "k-skill:hwp": 1,
     "korea-weather": 1,
-    "playwriter": 1
+    "playwriter": 1,
+    "research:rss-feeds": 1
   }
 }
