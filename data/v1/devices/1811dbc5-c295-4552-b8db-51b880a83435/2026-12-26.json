@@ -1,0 +1,45 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 36012,
+      "cache_write_tokens": 85714,
+      "headline_total": 694,
+      "input_tokens": 8,
+      "output_tokens": 686,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 152598,
+      "cache_write_tokens": 52655,
+      "headline_total": 1895,
+      "input_tokens": 364,
+      "output_tokens": 1300,
+      "reasoning_tokens": 231,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "aabc759532650b926b73d96bfd6fdcccc36a98a07423ef3b724ca268df64f1b4",
+  "date": "2026-12-26",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {},
+  "mcp_tools": {},
+  "models": {
+    "claude-haiku-5-5": 122420,
+    "claude-opus-5-5": 207148
+  },
+  "schema_version": 2,
+  "skills": {}
+}
