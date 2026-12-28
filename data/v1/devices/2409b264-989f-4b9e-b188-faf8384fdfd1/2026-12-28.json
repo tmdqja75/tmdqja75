@@ -1,0 +1,83 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 147228651,
+      "cache_write_tokens": 5267241,
+      "headline_total": 1414179,
+      "input_tokens": 2150,
+      "output_tokens": 1412029,
+      "reasoning_tokens": 0,
+      "session_count": 6,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 173223,
+      "cache_write_tokens": 0,
+      "headline_total": 186665,
+      "input_tokens": 185825,
+      "output_tokens": 538,
+      "reasoning_tokens": 302,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 2260200,
+      "cache_write_tokens": 34502,
+      "headline_total": 145684,
+      "input_tokens": 139550,
+      "output_tokens": 5573,
+      "reasoning_tokens": 561,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "cb60e3dae3b771deefdddb6283634c32061afec9b8025c8caacd297e857d1c6f",
+  "date": "2026-12-28",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_160d4398": 5,
+    "paseo": 173
+  },
+  "mcp_tools": {
+    "editor_paseo_160d4398/follow_needs_you": 2,
+    "editor_paseo_160d4398/follow_sync_workspace": 3,
+    "paseo/browser_close_tab": 5,
+    "paseo/browser_evaluate": 9,
+    "paseo/browser_new_tab": 5,
+    "paseo/browser_resize": 4,
+    "paseo/browser_screenshot": 9,
+    "paseo/follow_acknowledge_batch": 1,
+    "paseo/follow_ask_question": 11,
+    "paseo/follow_declare_done": 6,
+    "paseo/follow_enroll_workspace": 3,
+    "paseo/follow_link_item": 5,
+    "paseo/follow_needs_you": 48,
+    "paseo/follow_note_question": 10,
+    "paseo/follow_record_answer": 4,
+    "paseo/follow_sync_workspace": 45,
+    "paseo/follow_update_obligation": 2,
+    "paseo/follow_workspace_status": 6
+  },
+  "models": {
+    "claude-opus-5-5": 1074113,
+    "claude-opus-5-6": 153004043,
+    "codex-auto-review": 186665,
+    "gpt-6-sol": 1367856,
+    "gpt-6.1-terra": 904445
+  },
+  "schema_version": 2,
+  "skills": {
+    "(hidden)": 4,
+    "frontend-design:frontend-design": 1,
+    "graphify": 2,
+    "humanizer": 1,
+    "playwriter": 2,
+    "superpowers:brainstorming": 3,
+    "superpowers:executing-plans": 2,
+    "superpowers:finishing-a-development-branch": 1,
+    "superpowers:systematic-debugging": 1,
+    "superpowers:test-driven-development": 2,
+    "superpowers:writing-plans": 2,
+    "vgpu": 1
+  }
+}
