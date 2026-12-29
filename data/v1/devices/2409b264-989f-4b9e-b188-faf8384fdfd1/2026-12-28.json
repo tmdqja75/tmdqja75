@@ -1,42 +1,42 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 147228651,
-      "cache_write_tokens": 5267241,
-      "headline_total": 1414179,
-      "input_tokens": 2150,
-      "output_tokens": 1412029,
+      "cache_read_tokens": 151093907,
+      "cache_write_tokens": 5676739,
+      "headline_total": 1452774,
+      "input_tokens": 2262,
+      "output_tokens": 1450512,
       "reasoning_tokens": 0,
-      "session_count": 6,
+      "session_count": 7,
       "source_status": "available_with_activity"
     },
     "codex": {
-      "cache_read_tokens": 173223,
+      "cache_read_tokens": 1635843,
       "cache_write_tokens": 0,
-      "headline_total": 186665,
-      "input_tokens": 185825,
-      "output_tokens": 538,
-      "reasoning_tokens": 302,
-      "session_count": 1,
+      "headline_total": 1703767,
+      "input_tokens": 1700544,
+      "output_tokens": 2841,
+      "reasoning_tokens": 382,
+      "session_count": 2,
       "source_status": "available_with_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 2260200,
+      "cache_read_tokens": 3094099,
       "cache_write_tokens": 34502,
-      "headline_total": 145684,
-      "input_tokens": 139550,
-      "output_tokens": 5573,
-      "reasoning_tokens": 561,
-      "session_count": 3,
+      "headline_total": 279422,
+      "input_tokens": 262942,
+      "output_tokens": 12863,
+      "reasoning_tokens": 3617,
+      "session_count": 5,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "cb60e3dae3b771deefdddb6283634c32061afec9b8025c8caacd297e857d1c6f",
+  "checksum": "5b17e00bb41ee1977db7fc9aeee3d42932a8c2b12fc043ba4fbcafdee9ad7be7",
   "date": "2026-12-28",
   "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
   "mcp_servers": {
     "editor_paseo_160d4398": 5,
-    "paseo": 173
+    "paseo": 178
   },
   "mcp_tools": {
     "editor_paseo_160d4398/follow_needs_you": 2,
@@ -50,29 +50,33 @@
     "paseo/follow_ask_question": 11,
     "paseo/follow_declare_done": 6,
     "paseo/follow_enroll_workspace": 3,
-    "paseo/follow_link_item": 5,
-    "paseo/follow_needs_you": 48,
+    "paseo/follow_link_item": 6,
+    "paseo/follow_needs_you": 50,
     "paseo/follow_note_question": 10,
     "paseo/follow_record_answer": 4,
-    "paseo/follow_sync_workspace": 45,
+    "paseo/follow_sync_workspace": 46,
     "paseo/follow_update_obligation": 2,
-    "paseo/follow_workspace_status": 6
+    "paseo/follow_workspace_status": 7
   },
   "models": {
     "claude-opus-5-5": 1074113,
-    "claude-opus-5-6": 153004043,
+    "claude-opus-5-6": 157317392,
     "codex-auto-review": 186665,
     "gpt-6-sol": 1367856,
-    "gpt-6.1-terra": 904445
+    "gpt-6.1-terra": 3389184
   },
   "schema_version": 2,
   "skills": {
     "(hidden)": 4,
+    "apple-app-automation": 1,
+    "apple-calendar": 1,
+    "daily-ai-agent-job-search": 1,
     "frontend-design:frontend-design": 1,
     "graphify": 2,
     "humanizer": 1,
+    "korea-weather": 1,
     "playwriter": 2,
-    "superpowers:brainstorming": 3,
+    "superpowers:brainstorming": 4,
     "superpowers:executing-plans": 2,
     "superpowers:finishing-a-development-branch": 1,
     "superpowers:systematic-debugging": 1,
