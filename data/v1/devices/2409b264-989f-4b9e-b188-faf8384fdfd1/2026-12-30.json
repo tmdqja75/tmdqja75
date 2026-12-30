@@ -1,0 +1,79 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 309785046,
+      "cache_write_tokens": 9494468,
+      "headline_total": 2759388,
+      "input_tokens": 3786,
+      "output_tokens": 2755602,
+      "reasoning_tokens": 0,
+      "session_count": 5,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 11899406,
+      "cache_write_tokens": 0,
+      "headline_total": 12396077,
+      "input_tokens": 12332849,
+      "output_tokens": 55527,
+      "reasoning_tokens": 7701,
+      "session_count": 7,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 1793731,
+      "cache_write_tokens": 31851,
+      "headline_total": 131952,
+      "input_tokens": 127198,
+      "output_tokens": 4435,
+      "reasoning_tokens": 319,
+      "session_count": 3,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "2f6298885a7cd89f120c4880ebfb944be922cd734f7363c08d01298743c97467",
+  "date": "2026-12-30",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_046bbe55": 2,
+    "paseo": 190
+  },
+  "mcp_tools": {
+    "editor_paseo_046bbe55/follow_sync_workspace": 2,
+    "paseo/follow_ask_question": 18,
+    "paseo/follow_enroll_workspace": 2,
+    "paseo/follow_link_item": 2,
+    "paseo/follow_needs_you": 54,
+    "paseo/follow_note_question": 14,
+    "paseo/follow_record_answer": 6,
+    "paseo/follow_register_pr": 1,
+    "paseo/follow_show_card": 9,
+    "paseo/follow_sync_workspace": 76,
+    "paseo/follow_workspace_status": 6,
+    "paseo/get_agent_activity": 2
+  },
+  "models": {
+    "<synthetic>": 0,
+    "claude-opus-5-5": 63899,
+    "claude-opus-5-6": 321371655,
+    "claude-sonnet-5-6": 667247,
+    "codex-auto-review": 4587102,
+    "gpt-6.1-terra": 2250019,
+    "gpt-6.2-sol": 7452591
+  },
+  "schema_version": 2,
+  "skills": {
+    "docker-compose-service-maintenance": 1,
+    "frontend-design:frontend-design": 1,
+    "paseo-help": 1,
+    "playwriter": 2,
+    "realtime-transit-integration": 1,
+    "superpowers:brainstorming": 1,
+    "superpowers:executing-plans": 2,
+    "superpowers:finishing-a-development-branch": 1,
+    "superpowers:systematic-debugging": 2,
+    "superpowers:test-driven-development": 2,
+    "superpowers:using-git-worktrees": 1,
+    "superpowers:writing-plans": 2
+  }
+}
