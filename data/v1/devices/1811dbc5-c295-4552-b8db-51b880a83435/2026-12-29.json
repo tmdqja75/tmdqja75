@@ -1,13 +1,13 @@
 {
   "agents": {
     "claude_code": {
-      "cache_read_tokens": 34196105,
-      "cache_write_tokens": 2021499,
-      "headline_total": 301024,
-      "input_tokens": 748,
-      "output_tokens": 300276,
+      "cache_read_tokens": 34205108,
+      "cache_write_tokens": 2043102,
+      "headline_total": 301085,
+      "input_tokens": 750,
+      "output_tokens": 300335,
       "reasoning_tokens": 0,
-      "session_count": 7,
+      "session_count": 8,
       "source_status": "available_with_activity"
     },
     "codex": {
@@ -21,17 +21,17 @@
       "source_status": "available_with_zero_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 118259,
+      "cache_read_tokens": 147571,
       "cache_write_tokens": 54673,
-      "headline_total": 1936,
-      "input_tokens": 362,
-      "output_tokens": 1177,
-      "reasoning_tokens": 397,
-      "session_count": 1,
+      "headline_total": 50523,
+      "input_tokens": 39845,
+      "output_tokens": 6967,
+      "reasoning_tokens": 3711,
+      "session_count": 2,
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "7e75efdc215b1d67a5637f6c1eacbc591668527f7c3192c7979b538c07e23829",
+  "checksum": "877e50975666466b97d1eeff5d0ef9d9c3ea749d915cad762e6ea7b303d82303",
   "date": "2026-12-29",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
@@ -48,14 +48,17 @@
     "playwriter_latest/session_new": 1
   },
   "models": {
-    "claude-haiku-5-5": 90066,
+    "claude-haiku-5-5": 120733,
     "claude-opus-5-5": 174868,
     "claude-opus-5-6": 29940817,
-    "claude-sonnet-5-6": 6487745
+    "claude-sonnet-5-6": 6487745,
+    "gpt-6.1-terra": 77899
   },
   "schema_version": 2,
   "skills": {
     "playwriter": 1,
-    "superpowers:brainstorming": 1
+    "research-knowledge-workflows": 1,
+    "superpowers:brainstorming": 1,
+    "using-superpowers": 1
   }
 }

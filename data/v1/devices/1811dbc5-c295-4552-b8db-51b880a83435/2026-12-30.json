@@ -1,0 +1,69 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 76519929,
+      "cache_write_tokens": 5260673,
+      "headline_total": 667686,
+      "input_tokens": 1128,
+      "output_tokens": 666558,
+      "reasoning_tokens": 0,
+      "session_count": 15,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 590422,
+      "cache_write_tokens": 0,
+      "headline_total": 648003,
+      "input_tokens": 642966,
+      "output_tokens": 4514,
+      "reasoning_tokens": 523,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "source_unavailable"
+    }
+  },
+  "checksum": "2a1515c419b275ce537039c4466180473ee4581404502c8cb8c845a06f263f3d",
+  "date": "2026-12-30",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "paseo": 95,
+    "playwriter_latest": 10
+  },
+  "mcp_tools": {
+    "paseo/browser_evaluate": 6,
+    "paseo/browser_new_tab": 9,
+    "paseo/browser_snapshot": 3,
+    "paseo/follow_ask_question": 6,
+    "paseo/follow_enroll_workspace": 5,
+    "paseo/follow_link_item": 3,
+    "paseo/follow_needs_you": 25,
+    "paseo/follow_note_question": 7,
+    "paseo/follow_sync_workspace": 21,
+    "paseo/follow_update_obligation": 1,
+    "paseo/follow_withdraw_question": 2,
+    "paseo/follow_workspace_status": 7,
+    "playwriter_latest/execute": 10
+  },
+  "models": {
+    "<synthetic>": 0,
+    "claude-haiku-5-5": 121922,
+    "claude-opus-5-6": 82326366,
+    "gpt-6.2-sol": 648003
+  },
+  "schema_version": 2,
+  "skills": {
+    "paseo": 1,
+    "paseo-help": 1,
+    "playwriter": 4,
+    "superpowers:brainstorming": 1
+  }
+}
