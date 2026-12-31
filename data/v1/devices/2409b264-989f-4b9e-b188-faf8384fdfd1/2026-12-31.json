@@ -1,0 +1,66 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 90518114,
+      "cache_write_tokens": 3125057,
+      "headline_total": 641636,
+      "input_tokens": 1194,
+      "output_tokens": 640442,
+      "reasoning_tokens": 0,
+      "session_count": 2,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 31282,
+      "headline_total": 463,
+      "input_tokens": 352,
+      "output_tokens": 111,
+      "reasoning_tokens": 0,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "85dae65269e2de6b5c05ea9aaaf1a8cfb28840d11382c39e48d658ec0ddb67cb",
+  "date": "2026-12-31",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "paseo": 78
+  },
+  "mcp_tools": {
+    "paseo/follow_acknowledge_batch": 1,
+    "paseo/follow_ask_question": 8,
+    "paseo/follow_declare_done": 3,
+    "paseo/follow_find_action": 3,
+    "paseo/follow_link_item": 2,
+    "paseo/follow_needs_you": 24,
+    "paseo/follow_note_question": 3,
+    "paseo/follow_record_answer": 2,
+    "paseo/follow_register_pr": 4,
+    "paseo/follow_run_action": 1,
+    "paseo/follow_show_card": 3,
+    "paseo/follow_sync_workspace": 21,
+    "paseo/follow_workspace_status": 3
+  },
+  "models": {
+    "claude-opus-5-5": 31745,
+    "claude-opus-5-6": 94284807
+  },
+  "schema_version": 2,
+  "skills": {
+    "superpowers:executing-plans": 1,
+    "superpowers:finishing-a-development-branch": 1,
+    "superpowers:test-driven-development": 1,
+    "superpowers:writing-plans": 1
+  }
+}
