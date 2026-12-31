@@ -2,12 +2,12 @@
   "agents": {
     "claude_code": {
       "cache_read_tokens": 76519929,
-      "cache_write_tokens": 5260673,
-      "headline_total": 667686,
-      "input_tokens": 1128,
-      "output_tokens": 666558,
+      "cache_write_tokens": 5296390,
+      "headline_total": 667759,
+      "input_tokens": 1130,
+      "output_tokens": 666629,
       "reasoning_tokens": 0,
-      "session_count": 15,
+      "session_count": 16,
       "source_status": "available_with_activity"
     },
     "codex": {
@@ -21,17 +21,17 @@
       "source_status": "available_with_activity"
     },
     "hermes_agent": {
-      "cache_read_tokens": 0,
-      "cache_write_tokens": 0,
-      "headline_total": 0,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "reasoning_tokens": 0,
-      "session_count": 0,
-      "source_status": "source_unavailable"
+      "cache_read_tokens": 1785337,
+      "cache_write_tokens": 117948,
+      "headline_total": 24365,
+      "input_tokens": 400,
+      "output_tokens": 18719,
+      "reasoning_tokens": 5246,
+      "session_count": 1,
+      "source_status": "available_with_activity"
     }
   },
-  "checksum": "2a1515c419b275ce537039c4466180473ee4581404502c8cb8c845a06f263f3d",
+  "checksum": "d1a212dec781500e102af2ae491f85e236c3c71b10137a16579e002903d13364",
   "date": "2026-12-30",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
@@ -55,7 +55,8 @@
   },
   "models": {
     "<synthetic>": 0,
-    "claude-haiku-5-5": 121922,
+    "claude-haiku-5-5": 157712,
+    "claude-opus-5-5": 1927650,
     "claude-opus-5-6": 82326366,
     "gpt-6.2-sol": 648003
   },

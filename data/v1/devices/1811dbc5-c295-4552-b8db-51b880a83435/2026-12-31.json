@@ -1,0 +1,57 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 4298348,
+      "cache_write_tokens": 563167,
+      "headline_total": 33328,
+      "input_tokens": 128,
+      "output_tokens": 33200,
+      "reasoning_tokens": 0,
+      "session_count": 4,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 316649,
+      "cache_write_tokens": 56498,
+      "headline_total": 3708,
+      "input_tokens": 370,
+      "output_tokens": 2445,
+      "reasoning_tokens": 893,
+      "session_count": 1,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "eae9f66bf0f30b420df6d24c24fabc0701074d9b85587f45649062dd0d33f65a",
+  "date": "2026-12-31",
+  "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
+  "mcp_servers": {
+    "ccd_connectors": 1,
+    "ccd_turn": 3
+  },
+  "mcp_tools": {
+    "ccd_connectors/session_connectors_status": 1,
+    "ccd_turn/update_plan": 2,
+    "ccd_turn/wrap_up": 1
+  },
+  "models": {
+    "claude-haiku-5-5": 70759,
+    "claude-opus-5-5": 376855,
+    "claude-opus-5-6": 4031579,
+    "claude-sonnet-5-6": 792505
+  },
+  "schema_version": 2,
+  "skills": {
+    "paseo-help": 1,
+    "superpowers:systematic-debugging": 1
+  }
+}
