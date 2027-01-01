@@ -2,12 +2,12 @@
   "agents": {
     "claude_code": {
       "cache_read_tokens": 4298348,
-      "cache_write_tokens": 563167,
-      "headline_total": 33328,
-      "input_tokens": 128,
-      "output_tokens": 33200,
+      "cache_write_tokens": 597093,
+      "headline_total": 33412,
+      "input_tokens": 130,
+      "output_tokens": 33282,
       "reasoning_tokens": 0,
-      "session_count": 4,
+      "session_count": 5,
       "source_status": "available_with_activity"
     },
     "codex": {
@@ -31,7 +31,7 @@
       "source_status": "available_with_activity"
     }
   },
-  "checksum": "eae9f66bf0f30b420df6d24c24fabc0701074d9b85587f45649062dd0d33f65a",
+  "checksum": "8d3e85271099e919238ca4e194ef5fd31c4918d6624bac06de5ba540cfeaad28",
   "date": "2026-12-31",
   "device_id": "1811dbc5-c295-4552-b8db-51b880a83435",
   "mcp_servers": {
@@ -44,7 +44,7 @@
     "ccd_turn/wrap_up": 1
   },
   "models": {
-    "claude-haiku-5-5": 70759,
+    "claude-haiku-5-5": 104769,
     "claude-opus-5-5": 376855,
     "claude-opus-5-6": 4031579,
     "claude-sonnet-5-6": 792505
