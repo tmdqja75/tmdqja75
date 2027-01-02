@@ -1,0 +1,82 @@
+{
+  "agents": {
+    "claude_code": {
+      "cache_read_tokens": 21822502,
+      "cache_write_tokens": 1077805,
+      "headline_total": 257004,
+      "input_tokens": 482,
+      "output_tokens": 256522,
+      "reasoning_tokens": 0,
+      "session_count": 6,
+      "source_status": "available_with_activity"
+    },
+    "codex": {
+      "cache_read_tokens": 0,
+      "cache_write_tokens": 0,
+      "headline_total": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0,
+      "session_count": 0,
+      "source_status": "available_with_zero_activity"
+    },
+    "hermes_agent": {
+      "cache_read_tokens": 44608187,
+      "cache_write_tokens": 1019807,
+      "headline_total": 348452,
+      "input_tokens": 136541,
+      "output_tokens": 173016,
+      "reasoning_tokens": 38895,
+      "session_count": 7,
+      "source_status": "available_with_activity"
+    }
+  },
+  "checksum": "10e6f5fdaa1eb345562f61f09aae649e295434e49d34e654629fdda7dcdfbfb8",
+  "date": "2027-01-02",
+  "device_id": "2409b264-989f-4b9e-b188-faf8384fdfd1",
+  "mcp_servers": {
+    "editor_paseo_51f6042d": 1,
+    "editor_paseo_69480ccb": 51,
+    "paseo": 60
+  },
+  "mcp_tools": {
+    "editor_paseo_51f6042d/follow_sync_workspace": 1,
+    "editor_paseo_69480ccb/follow_needs_you": 17,
+    "editor_paseo_69480ccb/follow_register_pr": 2,
+    "editor_paseo_69480ccb/follow_sync_workspace": 31,
+    "editor_paseo_69480ccb/follow_withdraw_question": 1,
+    "paseo/browser_evaluate": 13,
+    "paseo/browser_logs": 2,
+    "paseo/browser_navigate": 2,
+    "paseo/browser_new_tab": 2,
+    "paseo/browser_reload": 1,
+    "paseo/browser_resize": 4,
+    "paseo/browser_screenshot": 11,
+    "paseo/create_terminal": 1,
+    "paseo/follow_declare_done": 1,
+    "paseo/follow_enroll_workspace": 2,
+    "paseo/follow_needs_you": 2,
+    "paseo/follow_record_answer": 1,
+    "paseo/follow_sync_workspace": 13,
+    "paseo/follow_workspace_status": 3,
+    "paseo/send_terminal_keys": 2
+  },
+  "models": {
+    "<synthetic>": 0,
+    "claude-opus-4-8": 3243,
+    "claude-opus-4-8[1m]": 741010,
+    "claude-opus-5-5": 63785,
+    "claude-opus-5-6": 20774215,
+    "claude-opus-5-6[1m]": 44877263,
+    "claude-sonnet-5-6": 2516137,
+    "minimax/minimax-m3": 20490,
+    "openai/gpt-5.4-mini": 99447,
+    "opus": 38167
+  },
+  "schema_version": 2,
+  "skills": {
+    "brainstorming": 1,
+    "docker-compose-service-maintenance": 2,
+    "superpowers:brainstorming": 2
+  }
+}
